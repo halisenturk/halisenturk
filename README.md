@@ -1,6 +1,6 @@
 # Hi, I'm Halis Şentürk 👋
 
-**Looking for a role in systems, networks or cybersecurity** · Strasbourg, France · French and Turkish
+**Looking for a role in systems, networks or cybersecurity** · Haguenau, France · French, English and Turkish
 
 I learn on a real machine: a Linux server at home that runs day and night. I monitor it, back it up, break it and repair it.
 Everything below runs on it or was built on it. On 6 December 2026 I rebuilt the whole server on an empty machine, from its backups and my
@@ -60,7 +60,7 @@ flowchart TB
 
 ## 🇫🇷 En français
 
-**Je cherche un poste dans les systèmes, les réseaux ou la cybersécurité**, à Strasbourg.
+**Je cherche un poste dans les systèmes, les réseaux ou la cybersécurité** · Haguenau · français, anglais et turc
 
 J'apprends sur une vraie machine : un serveur Linux à la maison, allumé jour et nuit, que je surveille, sauvegarde, casse et répare. Le 6 décembre 2026,
 je l'ai reconstruit sur une machine vide à partir de mes sauvegardes et de mes notes : 3 h 15, et douze manques trouvés dans la procédure.
