@@ -47,7 +47,7 @@ flowchart TB
 | | |
 |---|---|
 | [**npcwire-site**](https://github.com/halisenturk/npcwire-site) | [npcwire.com](https://npcwire.com), a guide site in three languages: the newsroom behind it, the checks that block a bad deploy, seven interactive tools for the readers. <br/>`Astro` `TypeScript` `Cloudflare Workers` `Claude API` |
-| [**npcwire-studio**](https://github.com/halisenturk/npcwire-studio) | A video studio without editing software: every frame is calculated, a second model checks the voice, a radar finds the topics. About 490,000 views in 34 days. <br/>`Node.js` `ffmpeg` `Qwen3-TTS` `Whisper` |
+| [**npcwire-studio**](https://github.com/halisenturk/npcwire-studio) | A video studio without editing software: every frame is calculated, a second model checks the voice, a radar finds the topics. About 520,000 views in 35 days. <br/>`Node.js` `ffmpeg` `Qwen3-TTS` `Whisper` |
 | [**deliberations**](https://github.com/halisenturk/deliberations) | A drafting assistant for municipal decisions. It marks what it does not know, and stored records can only be opened with the user's password. Tested in a real browser with the connection cut halfway. <br/>`FastAPI` `SQLite` `AES-256-GCM` `Claude API` |
 | [**webinsertion-studio**](https://github.com/halisenturk/webinsertion-studio) | The tools behind my design portfolio: true-size 3D mock-ups in Python, diagrams without a library, screenshots without a dependency. <br/>`Blender` `Python` `TypeScript` |
 | [**learn**](https://github.com/halisenturk/learn) | Short lessons from my own projects, then questions at the right time. Because using a tool is not the same as being able to explain it. <br/>`FastAPI` `SQLite` `Docker` |
