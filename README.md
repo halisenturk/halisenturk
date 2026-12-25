@@ -6,8 +6,7 @@ I learn on a real machine: a Linux server at home that runs day and night. I mon
 Almost everything below runs on it or was built on it. On 6 December 2026 I rebuilt the whole server on an empty machine, from its backups and my
 own notes: **3 hours 15 minutes, and twelve gaps found in the instructions.**
 
-**[The same projects, told step by step](https://halisenturk.github.io/en/homelab/)**, with diagrams and what went wrong. I am also a freelance graphic
-designer: that is the [rest of the site](https://halisenturk.github.io/en/) (temporary address).
+**[The same projects, told step by step](https://halisenturk.github.io/en/homelab/)**, with diagrams and what went wrong (temporary address).
 
 ## What I have built
 
@@ -72,6 +71,6 @@ Presque tout ce qui est présenté ici tourne dessus ou y a été construit : la
 installer, un site en trois langues, un studio vidéo entièrement écrit en code, un outil de rédaction chiffré. Chaque projet a un résumé en français.
 
 Je travaille avec Claude Code, une IA qui écrit une grande partie du code. Les besoins, les règles, les décisions, les commandes administrateur et la
-vérification finale sont à moi. Je suis aussi graphiste indépendant.
+vérification finale sont à moi.
 
-**[Les mêmes projets, racontés étape par étape](https://halisenturk.github.io/homelab/)** · [mon portfolio](https://halisenturk.github.io) (adresse provisoire)
+**[Les mêmes projets, racontés étape par étape](https://halisenturk.github.io/homelab/)** (adresse provisoire)
