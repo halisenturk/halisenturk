@@ -3,7 +3,7 @@
 **Looking for a role in systems, networks or cybersecurity** · Haguenau, France · French, English and Turkish
 
 I learn on a real machine: a Linux server at home that runs day and night. I monitor it, back it up, break it and repair it.
-Everything below runs on it or was built on it. On 6 December 2026 I rebuilt the whole server on an empty machine, from its backups and my
+Almost everything below runs on it or was built on it. On 6 December 2026 I rebuilt the whole server on an empty machine, from its backups and my
 own notes: **3 hours 15 minutes, and twelve gaps found in the instructions.**
 
 I am also a freelance graphic designer.
@@ -24,6 +24,7 @@ flowchart TB
   S --> W["<b>webinsertion-studio</b><br/>3D mock-ups by code"]
   S --> L["<b>learn</b><br/>lessons from my own projects"]
   N <--> V
+  P["💻 <b>laptop-fixes</b><br/>small repairs for a Linux desktop"]
 ```
 
 ### Systems and networks
@@ -32,6 +33,7 @@ flowchart TB
 |---|---|
 | [**homelab**](https://github.com/halisenturk/homelab) | A small production environment on an old laptop. Private network with HTTPS names and no open port on the router, four layers of monitoring (one from outside the house), three backup copies every night, a [maintenance script with a way back](https://github.com/halisenturk/homelab#maintenance-that-cannot-surprise-me), and [write-ups of what went wrong](https://github.com/halisenturk/homelab/blob/main/docs/lessons-learned.md). <br/>`Docker` `Caddy` `Tailscale` `ufw` `Prometheus` `Grafana` `restic` `systemd` `KVM` |
 | [**claude-code-autopilot**](https://github.com/halisenturk/claude-code-autopilot) | Six AI coding sessions as systemd services, with an automatic handover every evening. Includes the bug that stayed silent for two weeks, and the tests that came after it. <br/>`Bash` `systemd` `Python` |
+| [**laptop-fixes**](https://github.com/halisenturk/laptop-fixes) | Two small tools for a Linux desktop, for things that failed in silence: a cloud folder that was simply empty, and a screen lock that follows the power plug. Tested without real hardware or accounts. <br/>`Bash` `systemd` `D-Bus` `rclone` |
 
 ### A tool you can install
 
@@ -65,7 +67,7 @@ flowchart TB
 J'apprends sur une vraie machine : un serveur Linux à la maison, allumé jour et nuit, que je surveille, sauvegarde, casse et répare. Le 6 décembre 2026,
 je l'ai reconstruit sur une machine vide à partir de mes sauvegardes et de mes notes : 3 h 15, et douze manques trouvés dans la procédure.
 
-Tout ce qui est présenté ici tourne dessus ou y a été construit : la supervision et les sauvegardes, un assistant de recherche d'emploi que chacun peut
+Presque tout ce qui est présenté ici tourne dessus ou y a été construit : la supervision et les sauvegardes, un assistant de recherche d'emploi que chacun peut
 installer, un site en trois langues, un studio vidéo entièrement écrit en code, un outil de rédaction chiffré. Chaque projet a un résumé en français.
 
 Je travaille avec Claude Code, une IA qui écrit une grande partie du code. Les besoins, les règles, les décisions, les commandes administrateur et la
