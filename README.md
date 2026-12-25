@@ -6,7 +6,8 @@ I learn on a real machine: a Linux server at home that runs day and night. I mon
 Almost everything below runs on it or was built on it. On 6 December 2026 I rebuilt the whole server on an empty machine, from its backups and my
 own notes: **3 hours 15 minutes, and twelve gaps found in the instructions.**
 
-I am also a freelance graphic designer.
+**[The same projects, told step by step](https://halisenturk.github.io/en/homelab/)**, with diagrams and what went wrong. I am also a freelance graphic
+designer: that is the [rest of the site](https://halisenturk.github.io/en/) (temporary address).
 
 ## What I have built
 
@@ -45,9 +46,9 @@ flowchart TB
 
 | | |
 |---|---|
-| [**npcwire-site**](https://github.com/halisenturk/npcwire-site) | [npcwire.com](https://npcwire.com), a guide site in three languages: the newsroom behind it, the checks that block a bad deploy, the measuring. <br/>`Astro` `TypeScript` `Cloudflare Workers` `Claude API` |
+| [**npcwire-site**](https://github.com/halisenturk/npcwire-site) | [npcwire.com](https://npcwire.com), a guide site in three languages: the newsroom behind it, the checks that block a bad deploy, seven interactive tools for the readers. <br/>`Astro` `TypeScript` `Cloudflare Workers` `Claude API` |
 | [**npcwire-studio**](https://github.com/halisenturk/npcwire-studio) | A video studio without editing software: every frame is calculated, a second model checks the voice, a radar finds the topics. About 490,000 views in 34 days. <br/>`Node.js` `ffmpeg` `Qwen3-TTS` `Whisper` |
-| [**deliberations**](https://github.com/halisenturk/deliberations) | A drafting assistant for municipal decisions. It marks what it does not know, and stored records can only be opened with the user's password. <br/>`FastAPI` `SQLite` `AES-256-GCM` `Claude API` |
+| [**deliberations**](https://github.com/halisenturk/deliberations) | A drafting assistant for municipal decisions. It marks what it does not know, and stored records can only be opened with the user's password. Tested in a real browser with the connection cut halfway. <br/>`FastAPI` `SQLite` `AES-256-GCM` `Claude API` |
 | [**webinsertion-studio**](https://github.com/halisenturk/webinsertion-studio) | The tools behind my design portfolio: true-size 3D mock-ups in Python, diagrams without a library, screenshots without a dependency. <br/>`Blender` `Python` `TypeScript` |
 | [**learn**](https://github.com/halisenturk/learn) | Short lessons from my own projects, then questions at the right time. Because using a tool is not the same as being able to explain it. <br/>`FastAPI` `SQLite` `Docker` |
 
@@ -72,3 +73,5 @@ installer, un site en trois langues, un studio vidéo entièrement écrit en cod
 
 Je travaille avec Claude Code, une IA qui écrit une grande partie du code. Les besoins, les règles, les décisions, les commandes administrateur et la
 vérification finale sont à moi. Je suis aussi graphiste indépendant.
+
+**[Les mêmes projets, racontés étape par étape](https://halisenturk.github.io/homelab/)** · [mon portfolio](https://halisenturk.github.io) (adresse provisoire)
