@@ -22,7 +22,7 @@ flowchart TB
   S --> V["<b>npcwire-studio</b><br/>videos from two text files"]
   S --> D["<b>deliberations</b><br/>drafting tool, encrypted"]
   S --> W["<b>webinsertion-studio</b><br/>3D mock-ups by code"]
-  S --> L["<b>learn</b><br/>quiz from my own notes"]
+  S --> L["<b>learn</b><br/>lessons from my own projects"]
   N <--> V
 ```
 
@@ -30,8 +30,8 @@ flowchart TB
 
 | | |
 |---|---|
-| [**homelab**](https://github.com/halisenturk/homelab) | A small production environment on an old laptop. Private network with HTTPS names and no open port on the router, four layers of monitoring (one from outside the house), three backup copies every night, and [write-ups of what went wrong](https://github.com/halisenturk/homelab/blob/main/docs/lessons-learned.md). <br/>`Docker` `Caddy` `Tailscale` `ufw` `Prometheus` `Grafana` `restic` `systemd` `KVM` |
-| [**claude-code-autopilot**](https://github.com/halisenturk/claude-code-autopilot) | Six AI coding sessions as systemd services, with an automatic handover every evening. Includes the bug that stayed silent for two weeks. <br/>`Bash` `systemd` `Python` |
+| [**homelab**](https://github.com/halisenturk/homelab) | A small production environment on an old laptop. Private network with HTTPS names and no open port on the router, four layers of monitoring (one from outside the house), three backup copies every night, a [maintenance script with a way back](https://github.com/halisenturk/homelab#maintenance-that-cannot-surprise-me), and [write-ups of what went wrong](https://github.com/halisenturk/homelab/blob/main/docs/lessons-learned.md). <br/>`Docker` `Caddy` `Tailscale` `ufw` `Prometheus` `Grafana` `restic` `systemd` `KVM` |
+| [**claude-code-autopilot**](https://github.com/halisenturk/claude-code-autopilot) | Six AI coding sessions as systemd services, with an automatic handover every evening. Includes the bug that stayed silent for two weeks, and the tests that came after it. <br/>`Bash` `systemd` `Python` |
 
 ### A tool you can install
 
@@ -47,7 +47,7 @@ flowchart TB
 | [**npcwire-studio**](https://github.com/halisenturk/npcwire-studio) | A video studio without editing software: every frame is calculated, a second model checks the voice, a radar finds the topics. About 490,000 views in 34 days. <br/>`Node.js` `ffmpeg` `Qwen3-TTS` `Whisper` |
 | [**deliberations**](https://github.com/halisenturk/deliberations) | A drafting assistant for municipal decisions. It marks what it does not know, and stored records can only be opened with the user's password. <br/>`FastAPI` `SQLite` `AES-256-GCM` `Claude API` |
 | [**webinsertion-studio**](https://github.com/halisenturk/webinsertion-studio) | The tools behind my design portfolio: true-size 3D mock-ups in Python, diagrams without a library, screenshots without a dependency. <br/>`Blender` `Python` `TypeScript` |
-| [**learn**](https://github.com/halisenturk/learn) | Spaced repetition on my own server notes, because using a tool is not the same as being able to explain it. <br/>`FastAPI` `SQLite` `Docker` |
+| [**learn**](https://github.com/halisenturk/learn) | Short lessons from my own projects, then questions at the right time. Because using a tool is not the same as being able to explain it. <br/>`FastAPI` `SQLite` `Docker` |
 
 ## How I work
 
